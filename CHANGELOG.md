@@ -10,6 +10,13 @@ Changelog
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.16.0](https://github.com/jaywcjlove/scap/releases/tag/v1.16.0)
+
+1. feat: support color configuration for QR code.
+2. feat: add barcode recognition for screenshots.
+3. fix: resolve warnings and compatibility issues.
+4. refactor: replace deprecated CGWindowListCreateImage with ScreenCaptureKit.
+
 ## [v1.15.0](https://github.com/jaywcjlove/scap/releases/tag/v1.15.0)
 
 1. feat: support custom hotkey for Extract Screenshot Watermark in settings. 

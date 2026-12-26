@@ -10,6 +10,13 @@
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.16.0](https://github.com/jaywcjlove/scap/releases/tag/v1.16.0)
+
+1. 新功能：支持二维码颜色自定义配置
+2. 新功能：增加截图内条形码识别能力
+3. 修复：解决各类警告与兼容性问题
+4. 重构：使用 ScreenCaptureKit 替换已废弃的 CGWindowListCreateImage
+
 ## [v1.15.0](https://github.com/jaywcjlove/scap/releases/tag/v1.15.0)
 
 1. feat: 支持在设置中自定义提取截图水印的快捷键。
