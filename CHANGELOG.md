@@ -10,6 +10,13 @@ Changelog
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.17.0](https://github.com/jaywcjlove/scap/releases/tag/v1.17.0)
+
+1. feat: add a middle handle so arrows can be bent into curves. 
+2. feat: add large-head and long-shaft arrow styles, defaulting to large-head. 
+3. fix: freeze the desktop before showing the screenshot overlay. 
+4. fix: prevent canvas jump when panning after wheel zoom.
+
 ## [v1.16.0](https://github.com/jaywcjlove/scap/releases/tag/v1.16.0)
 
 1. feat: support color configuration for QR code.

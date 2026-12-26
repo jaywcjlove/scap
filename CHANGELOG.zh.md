@@ -10,6 +10,13 @@
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.17.0](https://github.com/jaywcjlove/scap/releases/tag/v1.17.0)
+
+1. feat：添加中间控制点，支持将箭头弯曲成曲线。
+2. feat：新增大箭头头部和长箭杆两种箭头样式，默认使用大箭头头部样式。
+3. fix：显示截图覆盖层之前冻结桌面画面。
+4. fix：修复滚轮缩放后拖动画布时画布位置跳动的问题。
+
 ## [v1.16.0](https://github.com/jaywcjlove/scap/releases/tag/v1.16.0)
 
 1. 新功能：支持二维码颜色自定义配置
