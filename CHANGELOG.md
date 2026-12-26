@@ -10,6 +10,13 @@ Changelog
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.15.0](https://github.com/jaywcjlove/scap/releases/tag/v1.15.0)
+
+1. feat: support custom hotkey for Extract Screenshot Watermark in settings. 
+2. feat: add frequency-domain digital blind watermark. 
+3. feat: support webp image format for load from clipboard. 
+4. fix: fix image saving failure issue.
+
 ## [v1.14.0](https://github.com/jaywcjlove/scap/releases/tag/v1.14.0)
 
 1. feat: add color fill support for circles and rectangles. 

@@ -10,6 +10,13 @@
 <img alt="Scap AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.15.0](https://github.com/jaywcjlove/scap/releases/tag/v1.15.0)
+
+1. feat: 支持在设置中自定义提取截图水印的快捷键。
+2. feat: 新增频域数字盲水印功能。
+3. feat: 支持从剪贴板加载 WebP 格式图片。
+4. fix: 修复图片保存失败的问题。
+
 ## [v1.14.0](https://github.com/jaywcjlove/scap/releases/tag/v1.14.0)
 
 1. feat: 圆形和矩形支持颜色填充
